@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brunch & Cocktails premium - Associaez gourmandise et mixologie pour un brunch d'exception avec cocktails signature et mimosas créatifs.">
+    <title>Brunch & Cocktails - Cocktails & Confettis</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Cocktails & Confettis</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="mariages.html">Mariages</a></li>
+                <li><a href="entreprises.html">Entreprises</a></li>
+                <li><a href="ateliers.html">Ateliers</a></li>
+                <li><a href="brunch.html" class="active">Brunch</a></li>
+                <li><a href="contact.html" class="btn-cta-nav">Devis gratuit</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Page Brunch -->
+    <section class="page-hero">
+        <div class="page-hero-background">
+            <img src="assets/images/brunch-hero.jpg" alt="Brunch cocktails" loading="lazy">
+            <div class="page-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Brunch & Cocktails<br>d'exception</h1>
+                <p>Associez gourmandise et mixologie pour un brunch premium. Cocktails signature, mimosas créatifs et expérience complète pour réveiller vos papilles.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Réserver mon brunch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Présentation -->
+    <section class="page-section">
+        <div class="container">
+            <div class="brunch-intro">
+                <div class="brunch-intro-text">
+                    <h2>L'alliance parfaite entre gourmandise et mixologie</h2>
+                    <p>Le brunch n'a jamais été aussi raffiné. Nous transformons ce moment convivial en une expérience gastronomique et mixologique d'exception. Imaginez des plats savoureux accompagnés de cocktails créatifs, de mimosas revisités et de mocktails énergisants.</p>
+                    <p>Notre bar mobile s'intègre parfaitement à votre brunch, qu'il soit privé, d'entreprise ou événementiel. Nous créons une ambiance chaleureuse et élégante où chaque détail compte pour sublimer votre expérience.</p>
+                </div>
+                <div class="brunch-intro-visual">
+                    <img src="assets/images/brunch-intro.jpg" alt="Brunch premium" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Carte Cocktails -->
+    <section class="page-section carte-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre Carte Cocktails</h2>
+                <p class="section-subtitle">Une sélection premium pour accompagner votre brunch</p>
+            </div>
+            
+            <!-- Filtres -->
+            <div class="carte-filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="avec-alcool">Avec alcool</button>
+                <button class="filter-btn" data-filter="sans-alcool">Sans alcool</button>
+            </div>
+
+            <!-- Cocktails Avec Alcool -->
+            <div class="carte-cocktails" data-category="avec-alcool">
+                <h3 class="carte-category-title">Cocktails Signature</h3>
+                <div class="cocktails-grid">
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/cocktail-mimosa.jpg" alt="Mimosa créatif" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Mimosa Exotique</h4>
+                            <p class="cocktail-ingredients">Champagne, jus d'orange, purée de mangue, sirop de coco</p>
+                            <p class="cocktail-description">Notre revisite du classique mimosa avec une touche tropicale raffinée. Parfait pour démarrer le brunch en douceur.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/cocktail-bellini.jpg" alt="Bellini premium" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Bellini Premium</h4>
+                            <p class="cocktail-ingredients">Prosecco, purée de pêche blanche, sirop de vanille</p>
+                            <p class="cocktail-description">Élégance italienne revisité avec des pêches fraîches et une note de vanille subtile. Sophistiqué et désaltérant.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/cocktail-sangria.jpg" alt="Sangria brunch" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Sangria du Matin</h4>
+                            <p class="cocktail-ingredients">Vin blanc, fruits frais de saison, eau pétillante, menthe</p>
+                            <p class="cocktail-description">Une sangria légère et fruitée adaptée au brunch. Fraîcheur et gourmandise pour réveiller les papilles.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/cocktail-spritz.jpg" alt="Spritz créatif" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Spritz Créatif</h4>
+                            <p class="cocktail-ingredients">Aperol, prosecco, eau pétillante, fruits rouges</p>
+                            <p class="cocktail-description">Notre version du Spritz avec des fruits rouges frais. Amertume équilibrée et notes fruitées pour un brunch moderne.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/cocktail-bloody.jpg" alt="Bloody Mary" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Bloody Mary Signature</h4>
+                            <p class="cocktail-ingredients">Vodka, jus de tomate, épices, Tabasco, Worcestershire</p>
+                            <p class="cocktail-description">Le classique revisité avec notre mélange d'épices secret. Tonique et savoureux pour les palais audacieux.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/cocktail-kir.jpg" alt="Kir royal" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Kir Royal aux Fruits</h4>
+                            <p class="cocktail-ingredients">Champagne, crème de cassis, purée de framboise</p>
+                            <p class="cocktail-description">Élégance française avec une pointe de framboise fraîche. Sophistiqué et raffiné pour un brunch d'exception.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cocktails Sans Alcool -->
+            <div class="carte-cocktails" data-category="sans-alcool">
+                <h3 class="carte-category-title">Mocktails Premium</h3>
+                <div class="cocktails-grid">
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/mocktail-energie.jpg" alt="Mocktail énergisant" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Boost Matinal</h4>
+                            <p class="cocktail-ingredients">Jus d'orange frais, gingembre, miel, eau pétillante</p>
+                            <p class="cocktail-description">Énergisant et vitaminé pour démarrer la journée en forme. Fraîcheur et vitalité garanties.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/mocktail-detox.jpg" alt="Mocktail détox" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Détox Vert</h4>
+                            <p class="cocktail-ingredients">Jus de pomme vert, épinards, citron vert, concombre</p>
+                            <p class="cocktail-description">Purifiant et rafraîchissant. L'allié parfait pour un brunch équilibré et healthy.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/mocktail-tropical.jpg" alt="Mocktail tropical" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Tropical Fizz</h4>
+                            <p class="cocktail-ingredients">Jus d'ananas, purée de mangue, eau de coco, citron vert</p>
+                            <p class="cocktail-description">Exotisme et fraîcheur pour un voyage gustatif sans quitter votre brunch. Dépaysant et gourmand.</p>
+                        </div>
+                    </div>
+
+                    <div class="cocktail-card">
+                        <div class="cocktail-image">
+                            <img src="assets/images/mocktail-berry.jpg" alt="Mocktail fruits rouges" loading="lazy">
+                        </div>
+                        <div class="cocktail-content">
+                            <h4>Berry Sparkle</h4>
+                            <p class="cocktail-ingredients">Fruits rouges frais, eau pétillante, sirop de framboise, basilic</p>
+                            <p class="cocktail-description">Gourmandise et fraîcheur avec des fruits rouges de saison. Une note d'herbe aromatique pour l'originalité.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formules Brunch -->
+    <section class="page-section brunch-formules-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos Formules Brunch</h2>
+                <p class="section-subtitle">Des prestations complètes pour votre événement</p>
+            </div>
+            <div class="brunch-formules-grid">
+                <div class="brunch-formule-card">
+                    <h3>Brunch Intime</h3>
+                    <div class="formule-price">À partir de 450€</div>
+                    <ul class="formule-list">
+                        <li>✓ Bar mobile (2h30)</li>
+                        <li>✓ 3 cocktails signature</li>
+                        <li>✓ 2 mocktails premium</li>
+                        <li>✓ Service jusqu'à 20 personnes</li>
+                        <li>✓ Barman professionnel</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">Choisir</a>
+                </div>
+
+                <div class="brunch-formule-card formule-featured">
+                    <div class="formule-badge">Populaire</div>
+                    <h3>Brunch Premium</h3>
+                    <div class="formule-price">À partir de 750€</div>
+                    <ul class="formule-list">
+                        <li>✓ Bar mobile (3h30)</li>
+                        <li>✓ Carte complète cocktails</li>
+                        <li>✓ Mocktails premium</li>
+                        <li>✓ Service jusqu'à 40 personnes</li>
+                        <li>✓ 2 barmans professionnels</li>
+                        <li>✓ Options champagne</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Choisir</a>
+                </div>
+
+                <div class="brunch-formule-card">
+                    <h3>Brunch Événementiel</h3>
+                    <div class="formule-price">Sur mesure</div>
+                    <ul class="formule-list">
+                        <li>✓ Bar mobile (4h+)</li>
+                        <li>✓ Carte sur mesure complète</li>
+                        <li>✓ Service illimité</li>
+                        <li>✓ Grande capacité</li>
+                        <li>✓ Équipe complète</li>
+                        <li>✓ Options premium</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">Demander un devis</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Cocktails & Confettis</h3>
+                    <p>Bar mobile haut de gamme pour événements d'exception en Bretagne et Grand-Ouest.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Nos Prestations</h4>
+                    <ul>
+                        <li><a href="mariages.html">Mariages</a></li>
+                        <li><a href="entreprises.html">Entreprises</a></li>
+                        <li><a href="ateliers.html">Ateliers Mixologie</a></li>
+                        <li><a href="brunch.html">Brunch & Cocktails</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact & Devis</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>📧 contact@cocktails-confettis.fr</li>
+                        <li>📱 06 12 34 56 78</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cocktails & Confettis. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CTA Flottant -->
+    <div class="floating-cta" id="floatingCta">
+        <a href="contact.html" class="floating-cta-btn">
+            <span>💬</span>
+            <span>Devis gratuit</span>
+        </a>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+═══════════════════════════════════════════════════════════════
+  COMMANDES À COPIER-COLLER DANS VOTRE TERMINAL
+═══════════════════════════════════════════════════════════════
+
+cd "/Users/admin/DEV AGENCY/DEV/cocktails-confettis-main" && git init && git remote remove origin 2>/dev/null; git remote add origin https://github.com/Lomig22/cocktails-confettis.git && git add . && git commit -m "Mise à jour complète du site Cocktails & Confettis" && git branch -M main && git push -u origin main
+
+═══════════════════════════════════════════════════════════════
+  OU EXÉCUTEZ LE SCRIPT :
+═══════════════════════════════════════════════════════════════
+
+cd "/Users/admin/DEV AGENCY/DEV/cocktails-confettis-main"
+chmod +x EXECUTER_MAINTENANT.sh
+./EXECUTER_MAINTENANT.sh
+
+═══════════════════════════════════════════════════════════════

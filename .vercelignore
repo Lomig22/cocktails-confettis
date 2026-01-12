@@ -1,0 +1,17 @@
+# Fichiers à ignorer lors du déploiement Vercel
+*.md
+.git/
+.gitignore
+.cursor/
+node_modules/
+*.zip
+*.tar.gz
+DEPLOIEMENT_PREVIEW.md
+PROCHAINES_ETAPES.md
+PREVIEW_LOCALE.md
+DEMARRAGE_RAPIDE.md
+GUIDE_IMAGES.md
+RESUME_IMAGES.md
+LIENS_PHOTOS_TEMOIGNAGES.md
+ACTION_IMAGES.md
+start-server.sh

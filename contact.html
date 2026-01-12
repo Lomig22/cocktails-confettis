@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact & Devis - Obtenez un devis personnalisé pour votre événement. Formulaire multi-étapes simple et rapide.">
+    <title>Contact & Devis - Cocktails & Confettis</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Cocktails & Confettis</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="mariages.html">Mariages</a></li>
+                <li><a href="entreprises.html">Entreprises</a></li>
+                <li><a href="ateliers.html">Ateliers</a></li>
+                <li><a href="brunch.html">Brunch</a></li>
+                <li><a href="contact.html" class="btn-cta-nav active">Devis gratuit</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Contact -->
+    <section class="page-hero contact-hero">
+        <div class="page-hero-background">
+            <img src="assets/images/contact-hero.jpg" alt="Contact" loading="lazy">
+            <div class="page-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Demandez votre devis<br>personnalisé</h1>
+                <p>Quelques minutes suffisent pour obtenir une proposition sur mesure pour votre événement. Remplissez le formulaire et nous vous recontacterons rapidement.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formulaire -->
+    <section class="page-section contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form class="contact-form multi-step-form" id="contactForm">
+                        <!-- Step 1: Type d'événement -->
+                        <div class="form-step active" data-step="1">
+                            <h2>Type d'événement</h2>
+                            <div class="form-group">
+                                <label for="event-type">Quel type d'événement souhaitez-vous organiser ? *</label>
+                                <select id="event-type" name="eventType" required>
+                                    <option value="">Sélectionner un type</option>
+                                    <option value="mariage">Mariage</option>
+                                    <option value="entreprise">Événement Entreprise</option>
+                                    <option value="atelier">Atelier Mixologie</option>
+                                    <option value="brunch">Brunch</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+                            <div class="form-step-buttons">
+                                <button type="button" class="btn btn-primary" onclick="nextStep()">Suivant</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Informations de base -->
+                        <div class="form-step" data-step="2">
+                            <h2>Vos Informations</h2>
+                            <div class="form-group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-step-buttons">
+                                <button type="button" class="btn btn-outline" onclick="prevStep()">Précédent</button>
+                                <button type="button" class="btn btn-primary" onclick="nextStep()">Suivant</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Détails de l'événement -->
+                        <div class="form-step" data-step="3">
+                            <h2>Détails de l'événement</h2>
+                            <div class="form-group">
+                                <label for="event-date">Date de l'événement *</label>
+                                <input type="date" id="event-date" name="eventDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="event-location">Lieu de l'événement *</label>
+                                <input type="text" id="event-location" name="eventLocation" placeholder="Ville, adresse..." required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests-number">Nombre d'invités *</label>
+                                <input type="number" id="guests-number" name="guestsNumber" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="duration">Durée souhaitée</label>
+                                <select id="duration" name="duration">
+                                    <option value="">Sélectionner</option>
+                                    <option value="2h">2 heures</option>
+                                    <option value="3h">3 heures</option>
+                                    <option value="4h">4 heures</option>
+                                    <option value="5h+">5 heures ou plus</option>
+                                </select>
+                            </div>
+                            <div class="form-step-buttons">
+                                <button type="button" class="btn btn-outline" onclick="prevStep()">Précédent</button>
+                                <button type="button" class="btn btn-primary" onclick="nextStep()">Suivant</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Message et soumission -->
+                        <div class="form-step" data-step="4">
+                            <h2>Votre Message</h2>
+                            <div class="form-group">
+                                <label for="message">Décrivez votre projet, vos envies, vos questions... *</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" value="1">
+                                    <span>Je souhaite recevoir les actualités et offres de Cocktails & Confettis</span>
+                                </label>
+                            </div>
+                            <div class="form-step-buttons">
+                                <button type="button" class="btn btn-outline" onclick="prevStep()">Précédent</button>
+                                <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+                            </div>
+                        </div>
+
+                        <!-- Progress Bar -->
+                        <div class="form-progress">
+                            <div class="progress-bar" id="progressBar"></div>
+                            <div class="progress-steps">
+                                <span class="progress-step active" data-step="1">1</span>
+                                <span class="progress-step" data-step="2">2</span>
+                                <span class="progress-step" data-step="3">3</span>
+                                <span class="progress-step" data-step="4">4</span>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h2>Demande envoyée avec succès !</h2>
+                        <p>Merci pour votre demande. Nous vous recontacterons dans les plus brefs délais pour discuter de votre projet.</p>
+                        <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3>Contact Direct</h3>
+                        <div class="info-item">
+                            <span class="info-icon">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:contact@cocktails-confettis.fr">contact@cocktails-confettis.fr</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📱</span>
+                            <div>
+                                <strong>Téléphone</strong>
+                                <a href="tel:+33612345678">06 12 34 56 78</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <strong>Zones d'intervention</strong>
+                                <p>Bretagne & Grand-Ouest</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Horaires</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span>Lundi - Vendredi</span>
+                                <span>9h - 19h</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Samedi</span>
+                                <span>10h - 18h</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Dimanche</span>
+                                <span>Sur rendez-vous</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section FAQ -->
+    <section id="faq" class="page-section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Questions Fréquentes</h2>
+                <p class="section-subtitle">Trouvez rapidement les réponses à vos questions</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Quelles sont vos zones d'intervention ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nous intervenons dans toute la Bretagne et le Grand-Ouest (Loire-Atlantique, Maine-et-Loire, Vendée, etc.). Pour les événements plus éloignés, n'hésitez pas à nous contacter pour étudier la faisabilité.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Quels sont les délais de réservation recommandés ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nous recommandons de réserver au moins 2 à 3 mois à l'avance pour les mariages et événements d'entreprise. Pour les ateliers, 1 mois est généralement suffisant. En haute saison (printemps-été), il est préférable de s'y prendre encore plus tôt.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Proposez-vous des options sans alcool ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolument ! Nous proposons une large gamme de mocktails premium, de jus frais et de boissons sans alcool sophistiquées. Tous nos événements peuvent être adaptés avec des options sans alcool de qualité.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Le matériel est-il fourni ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui, nous fournissons tout le matériel nécessaire : bar mobile, verres, shakers, ingrédients, décoration, etc. Vous n'avez rien à prévoir, nous nous occupons de tout.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Peut-on personnaliser les cocktails ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Bien sûr ! La personnalisation est au cœur de notre approche. Nous proposons des dégustations pré-événement pour créer des cocktails sur mesure qui reflètent vos goûts et votre personnalité.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Quels sont les moyens de paiement acceptés ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nous acceptons les virements bancaires, les chèques et les paiements en ligne. Un acompte est généralement demandé à la réservation, le solde étant réglé avant ou le jour de l'événement.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Que se passe-t-il en cas d'annulation ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Les conditions d'annulation varient selon le type d'événement et le délai. En général, l'acompte est remboursable jusqu'à 30 jours avant l'événement. Nous discutons des conditions spécifiques lors de la réservation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Cocktails & Confettis</h3>
+                    <p>Bar mobile haut de gamme pour événements d'exception en Bretagne et Grand-Ouest.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Nos Prestations</h4>
+                    <ul>
+                        <li><a href="mariages.html">Mariages</a></li>
+                        <li><a href="entreprises.html">Entreprises</a></li>
+                        <li><a href="ateliers.html">Ateliers Mixologie</a></li>
+                        <li><a href="brunch.html">Brunch & Cocktails</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact & Devis</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>📧 contact@cocktails-confettis.fr</li>
+                        <li>📱 06 12 34 56 78</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cocktails & Confettis. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CTA Flottant -->
+    <div class="floating-cta" id="floatingCta">
+        <a href="contact.html" class="floating-cta-btn">
+            <span>💬</span>
+            <span>Devis gratuit</span>
+        </a>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
