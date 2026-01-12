@@ -1,0 +1,15 @@
+# Fichiers à ignorer par Git
+*.sh
+*.txt
+.DS_Store
+node_modules/
+.env
+.env.local
+*.log
+*.zip
+*.tar.gz
+
+# Fichiers de documentation locale (optionnel)
+PUSH_*.sh
+COPIEZ_*.txt
+*_TOKEN*
